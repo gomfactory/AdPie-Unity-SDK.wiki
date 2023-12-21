@@ -12,5 +12,4 @@
 
 ## 공통
 
-* [(AOS) 에러코드](https://github.com/gomfactory/AdPie-Android-SDK/wiki/%EC%97%90%EB%9F%AC%EC%BD%94%EB%93%9C)
-* [(iOS) 에러코드](https://github.com/gomfactory/AdPie-iOS-SDK/wiki/%EC%97%90%EB%9F%AC%EC%BD%94%EB%93%9C)
+* [에러코드](https://github.com/gomfactory/AdPie-Unity-SDK/wiki/%EC%97%90%EB%9F%AC%EC%BD%94%EB%93%9C)
